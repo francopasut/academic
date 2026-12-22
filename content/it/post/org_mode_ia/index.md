@@ -11,7 +11,7 @@ tags:
 image:
   placement: 3
   preview_only: false 
-  caption: 'Org Mode and AI'
+  caption: 'Org Mode e IA'
 canonicalUrl: https://francopasut.blogspot.com/2026/12/org-mode-ai-tempi-dellia.html
 ---
 

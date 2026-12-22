@@ -1,7 +1,7 @@
 title = "Franco Pasut"
 baseURL = "https://francopasut.netlify.app/"
 theme = ["ananke"]
-resourceDir = "../resources"
+resourceDir = "resources"
 
 defaultContentLanguage = "en"
 sectionPagesMenu = "main"
